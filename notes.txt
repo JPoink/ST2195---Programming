@@ -1,3 +1,4 @@
 Data Science Lab 1 Notes
 Learning Git is fun!
 Adding a third line:Messy and MESSI
+Computers talk? Maybe remember Artificial Unintelligence!
